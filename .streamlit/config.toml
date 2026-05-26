@@ -1,0 +1,21 @@
+# .streamlit/config.toml
+
+[theme]
+# Fondo principal (60% Negro - Variante oscura)
+backgroundColor = "#0a0a0f"
+
+# Fondo secundario para cards/sidebar (60% Negro - Variante ligeramente más clara)
+secondaryBackgroundColor = "#13101e"
+
+# Color primario para botones y acentos (30% Morado)
+primaryColor = "#7c3aed"
+
+# Color del texto
+textColor = "#ffffff"
+
+# Fuente limpia y moderna
+font = "sans serif"
+
+[server]
+port = 8501
+enableCORS = false

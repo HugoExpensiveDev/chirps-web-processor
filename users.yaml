@@ -1,0 +1,22 @@
+# users.yaml
+credentials:
+  usernames:
+    admin:
+      email: admin@institucion.edu
+      name: Administrador Principal
+      password: $2b$12$Wv05n0H/3R/kC.A/ZqG/u.Y9h2z2aA.aE/1QZ6d3f2h6l.x/1QZ6d # admin123
+      roles:
+        - admin
+    investigador:
+      email: user@institucion.edu
+      name: Investigador CHIRPS
+      password: $2b$12$E8R0k/L/Z3Z5p/E8R0k/L.P/E8R0k/L/Z3Z5p/E8R0k/L/Z3Z5p # user123
+      roles:
+        - user
+cookie:
+  expiry_days: 30
+  key: chirps_secret_signature_key
+  name: chirps_auth_cookie
+pre-authorized:
+  emails:
+    - mcorr@institucion.edu

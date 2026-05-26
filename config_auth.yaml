@@ -1,0 +1,14 @@
+cookie:
+  expiry_days: 30
+  key: chirps_secret_key
+  name: chirps_auth_cookie
+credentials:
+  usernames:
+    admin:
+      email: admin@example.com
+      name: Administrador del Sistema
+      password: $2b$12$ZKb1MeeHt5pNchRz7qzKKePTqRfkZIeC.EchKwJccYlSOm0T.XY0O
+    k1ra:
+      email: k1ra@example.com
+      name: K1ra Operador
+      password: $2b$12$5GPNcNlkUz0oWy6O3BqazeRMZ4ggxvC51BWVBcrWjc49Gx621D/mC
